@@ -1,0 +1,19 @@
+# Daily post learning log
+
+Kept by the daily post task. Not published (the site build skips files starting with an underscore). The repository is public, so nothing private goes here.
+
+## Posts
+
+- 2026-12-02 | blog-what-to-put-in-the-brief-when-you-hire-a-fractional-marketing-director.html | fractional marketing director uk | Fractional and interim leadership | how to | 1375 words
+
+## Scoreboard
+
+Too early. First scoring runs on a Monday once posts have been live 14 days with 20 impressions.
+
+## Worth a push
+
+None yet.
+
+## Lessons
+
+None yet.

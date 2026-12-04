@@ -4,6 +4,7 @@ Kept by the daily post task. Not published (the site build skips files starting 
 
 ## Posts
 
+- 2026-12-04 | blog-marketing-consultant-what-one-does-how-fees-work-and-how-to-choose-one.html | marketing consultant | Fractional and interim leadership (growth focus) | how to | 1343 words
 - 2026-12-03 | blog-attribution-models-for-business-owners-last-click-data-driven-and-what.html | marketing attribution models | Tracking and attribution | X or Y | 1158 words
 - 2026-12-02 | blog-what-to-put-in-the-brief-when-you-hire-a-fractional-marketing-director.html | fractional marketing director uk | Fractional and interim leadership | how to | 1375 words
 

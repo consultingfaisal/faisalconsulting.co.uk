@@ -4,6 +4,7 @@ Kept by the daily post task. Not published (the site build skips files starting 
 
 ## Posts
 
+- 2026-12-06 | blog-b2b-marketing-a-practical-guide-for-small-and-mid-sized-uk-firms.html | b2b marketing | Fractional and interim leadership (growth focus) | statement | 1383 words
 - 2026-12-05 | blog-chief-marketing-officer-meaning-what-a-cmo-does-in-plain-terms.html | chief marketing officer meaning | Fractional and interim leadership (growth focus) | statement | 1232 words
 - 2026-12-04 | blog-marketing-consultant-what-one-does-how-fees-work-and-how-to-choose-one.html | marketing consultant | Fractional and interim leadership (growth focus) | how to | 1343 words
 - 2026-12-03 | blog-attribution-models-for-business-owners-last-click-data-driven-and-what.html | marketing attribution models | Tracking and attribution | X or Y | 1158 words

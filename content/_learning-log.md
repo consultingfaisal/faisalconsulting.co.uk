@@ -4,6 +4,7 @@ Kept by the daily post task. Not published (the site build skips files starting 
 
 ## Posts
 
+- 2026-12-07 | blog-ppc-agency-what-to-expect-and-what-to-check-before-you-hire-one.html | ppc agency | Paid media and Google Ads (growth focus) | how to | 1327 words
 - 2026-12-06 | blog-b2b-marketing-a-practical-guide-for-small-and-mid-sized-uk-firms.html | b2b marketing | Fractional and interim leadership (growth focus) | statement | 1383 words
 - 2026-12-05 | blog-chief-marketing-officer-meaning-what-a-cmo-does-in-plain-terms.html | chief marketing officer meaning | Fractional and interim leadership (growth focus) | statement | 1232 words
 - 2026-12-04 | blog-marketing-consultant-what-one-does-how-fees-work-and-how-to-choose-one.html | marketing consultant | Fractional and interim leadership (growth focus) | how to | 1343 words
@@ -12,12 +13,28 @@ Kept by the daily post task. Not published (the site build skips files starting 
 
 ## Scoreboard
 
-Too early. First scoring runs on a Monday once posts have been live 14 days with 20 impressions.
+Scored 7 Dec 2026 from Search Console (Supermetrics, last 30 days). The free plan only returned data from 23 Nov 2026, so these are about two weeks of data, not 30 days. A post counts once it has been live 14 days (published by 23 Nov 2026) and has 20 impressions. Teardowns are left out.
+
+Posts that count: 6. Clicks: 0 across all six.
+
+By pillar (average impressions and clicks per post):
+- Fractional and interim leadership: 4 posts, 369 impressions, 0 clicks. One post (the plain guide to a fractional marketing director, 1,274 impressions) carries most of it; without it the other three average 67.
+- Paid media and Google Ads: too early (1 post counts).
+- Tracking and attribution: too early (0 posts count).
+- Sectors and Spain: too early (1 post counts).
+
+By title shape:
+- Question: too early (2 posts count).
+- X or Y, how to, checklist, statement: too early (1 post each).
 
 ## Worth a push
 
-None yet.
+Posts at average position 8 to 20, most impressions first (23 Nov to 7 Dec 2026):
+- blog-fix-underperforming-google-ads-where-to-start-when-results-drop.html: 28 impressions, position 9.8, 0 clicks.
+- blog-hiring-a-fractional-cmo-in-the-uk-the-questions-to-ask-before-you-sign.html: 23 impressions, position 12.9, 0 clicks.
+- blog-brand-or-non-brand-search-are-you-paying-for-customers-you-already-had.html: 17 impressions, position 8.1, 0 clicks.
 
 ## Lessons
 
-None yet.
+- 2026-12-07: Fractional leadership posts win the impressions (4 counting posts, average 369) but sit around position 33 to 37 with 0 clicks. Rows in this pillar should go after narrower questions where a page two or page one place is realistic.
+- 2026-12-07: Paid media posts on a specific problem rank higher on few impressions (fix underperforming Google Ads position 9.8, brand or non-brand position 8.1). Keep about 1 row in 4 testing specific Google Ads problem posts.

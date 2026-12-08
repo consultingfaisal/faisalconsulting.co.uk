@@ -4,6 +4,7 @@ Kept by the daily post task. Not published (the site build skips files starting 
 
 ## Posts
 
+- 2026-12-08 | blog-fractional-marketing-director-the-pros-the-cons-and-how-to-decide.html | fractional marketing director | Fractional and interim leadership (growth focus) | statement | 1342 words
 - 2026-12-07 | blog-ppc-agency-what-to-expect-and-what-to-check-before-you-hire-one.html | ppc agency | Paid media and Google Ads (growth focus) | how to | 1327 words
 - 2026-12-06 | blog-b2b-marketing-a-practical-guide-for-small-and-mid-sized-uk-firms.html | b2b marketing | Fractional and interim leadership (growth focus) | statement | 1383 words
 - 2026-12-05 | blog-chief-marketing-officer-meaning-what-a-cmo-does-in-plain-terms.html | chief marketing officer meaning | Fractional and interim leadership (growth focus) | statement | 1232 words

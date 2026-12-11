@@ -4,6 +4,7 @@ Kept by the daily post task. Not published (the site build skips files starting 
 
 ## Posts
 
+- 2026-12-11 | blog-reviewing-an-agency-proposal-what-to-question-before-you-sign.html | marketing agency proposal | Team and agency accountability (feeds services.html) | how to | 1352 words
 - 2026-12-10 | blog-fractional-marketing-for-a-founder-led-business-are-you-ready.html | fractional marketing for startups | Fractional and interim leadership | question | 1220 words
 - 2026-12-09 | blog-your-landing-page-is-losing-the-click-what-to-check-before-you-change.html | landing page conversion rate | Paid media and Google Ads | statement | 1380 words
 - 2026-12-08 | blog-fractional-marketing-director-the-pros-the-cons-and-how-to-decide.html | fractional marketing director | Fractional and interim leadership (growth focus) | statement | 1342 words

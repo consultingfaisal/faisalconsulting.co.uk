@@ -4,6 +4,7 @@ Kept by the daily post task. Not published (the site build skips files starting 
 
 ## Posts
 
+- 2026-12-12 | blog-tracking-booked-calls-making-calendly-and-form-leads-count-in-google-a.html | track calendly conversions google ads | Tracking and attribution | how to | 1334 words
 - 2026-12-11 | blog-reviewing-an-agency-proposal-what-to-question-before-you-sign.html | marketing agency proposal | Team and agency accountability (feeds services.html) | how to | 1352 words
 - 2026-12-10 | blog-fractional-marketing-for-a-founder-led-business-are-you-ready.html | fractional marketing for startups | Fractional and interim leadership | question | 1220 words
 - 2026-12-09 | blog-your-landing-page-is-losing-the-click-what-to-check-before-you-change.html | landing page conversion rate | Paid media and Google Ads | statement | 1380 words

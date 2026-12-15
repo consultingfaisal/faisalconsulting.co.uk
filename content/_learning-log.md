@@ -4,6 +4,7 @@ Kept by the daily post task. Not published (the site build skips files starting 
 
 ## Posts
 
+- 2026-12-15 | blog-covering-a-gap-in-marketing-leadership-interim-cover-that-works.html | interim marketing cover | Fractional and interim leadership | how to | 1260 words
 - 2026-12-14 | blog-performance-max-how-to-see-what-you-are-actually-paying-for.html | performance max reporting | Paid media and Google Ads | how to | 1225 words
 - 2026-12-13 | blog-hiring-international-talent-in-spain-employer-branding-that-reaches-en.html | employer branding spain | Sectors and Spain | how to | 1242 words
 - 2026-12-12 | blog-tracking-booked-calls-making-calendly-and-form-leads-count-in-google-a.html | track calendly conversions google ads | Tracking and attribution | how to | 1334 words

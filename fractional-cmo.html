@@ -27,6 +27,31 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://faisalconsulting.co.uk/"},{"@type":"ListItem","position":2,"name":"Services","item":"https://faisalconsulting.co.uk/services.html"},{"@type":"ListItem","position":3,"name":"Fractional CMO UK","item":"https://faisalconsulting.co.uk/fractional-cmo.html"}]}
 </script>
+<style id="fc-cta">
+/* Conversion fixes, Dec 2026: hero trust line, mobile hero spacing, mobile sticky "Book a call" bar.
+   Kept inline on the main service pages only. To move into style.css, run scripts/minify_assets.py after. */
+.fc-trust{margin:16px 0 0;max-width:60ch;font-size:14px;line-height:1.5;color:var(--charcoal)}
+.v2-on-forest .fc-trust{color:var(--on-forest-muted)}
+.fc-sticky-cta{display:none}
+@media (max-width:600px){
+  .v2-hero{padding-top:36px;padding-bottom:56px}
+  .v2-hero h1{font-size:36px;margin-top:14px}
+  .v2-hero-lead{margin-top:18px;font-size:17px}
+  .v2-hero .v2-actions{margin-top:22px}
+  .lp-hero{padding-top:28px;gap:28px}
+  .lp-hero-copy{display:flex;flex-direction:column}
+  .lp-hero h1{font-size:30px;margin-bottom:0}
+  .lp-hero .hero-actions{order:2;margin-top:20px}
+  .lp-hero .fc-trust{order:3}
+  .lp-hero .lp-sub{order:4;font-size:16px;margin:20px 0 0}
+  .cs-hero .hero-actions{margin-top:20px}
+  .fc-hero-cta .btn{width:100%}
+  .fc-sticky-cta{display:block;position:fixed;left:0;right:0;bottom:0;z-index:9000;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:var(--forest);border-top:1px solid var(--rule-on-forest)}
+  .fc-sticky-cta .btn{display:flex;width:100%;min-height:48px;background:var(--lime);border-color:var(--lime);color:var(--forest)}
+  #cookie-banner:not([hidden]) ~ .fc-sticky-cta{display:none}
+  body{padding-bottom:72px}
+}
+</style>
 </head>
 <body class="landing-page">
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -44,9 +69,10 @@
       <p class="lp-kicker">Fractional CMO &middot; UK</p>
       <h1>A fractional CMO for UK businesses. <span>Board-level marketing leadership, without a full-time hire.</span></h1>
       <p class="lp-sub">A Fractional CMO sits at the same strategic level as a full-time Chief Marketing Officer &mdash; owning the marketing function, accountable to the board &mdash; for a fraction of the commitment. I've held that level of accountability running performance and digital strategy across a £75M+ budget at Mars and a £2bn portfolio at Tata Communications.</p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="https://calendly.com/hello-faisalconsulting/30min">Book a 15 min discovery call</a>
+      <div class="hero-actions fc-hero-cta">
+        <a class="btn btn-primary" href="https://calendly.com/hello-faisalconsulting/30min" data-cta="hero">Book a free 15 min call</a>
       </div>
+      <p class="fc-trust">11+ years leading performance marketing for brands including Mars, Tata Communications, Bupa Global and Royal Mail.</p>
     </div>
     <aside class="lp-diagnostic" aria-label="Where I start">
       <p class="lp-diagnostic-label">Where I start</p>
@@ -246,6 +272,7 @@
   <button type="button" class="cookie-btn cookie-btn--accept" data-consent="accept">Accept</button>
   <button type="button" class="cookie-btn cookie-btn--decline" data-consent="decline">Decline</button>
 </div>
+<div class="fc-sticky-cta"><a class="btn btn-primary" href="https://calendly.com/hello-faisalconsulting/30min" data-cta="sticky-mobile">Book a free call</a></div>
 <script src="site.min.js?v=e2fcc6b16b"></script>
 </body>
 </html>

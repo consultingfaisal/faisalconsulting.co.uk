@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="description" content="UTM tracking best practice in plain terms: which tags to use, how to name them, when to leave them off, and how to check GA4 reads them the way you meant.">
+<title>UTM Tracking Best Practice: Rules for Clean Reports</title>
+<link rel="canonical" href="https://faisalconsulting.co.uk/blog-utm-tagging-rules-that-keep-your-reports-clean.html">
+<meta property="og:title" content="UTM Tracking Best Practice: Rules for Clean Reports">
+<meta property="og:description" content="UTM tracking best practice in plain terms: the tags to use, a naming rule that holds, where tags do not belong and how to check them in GA4.">
+<meta property="og:image" content="https://faisalconsulting.co.uk/social-preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://faisalconsulting.co.uk/blog-utm-tagging-rules-that-keep-your-reports-clean.html">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="UTM Tracking Best Practice: Rules for Clean Reports">
+<meta name="twitter:description" content="UTM tracking best practice in plain terms: which tags to use, how to name them, when to leave them off, and how to check GA4 reads them the way you meant.">
+<meta name="twitter:image" content="https://faisalconsulting.co.uk/social-preview.jpg">
+<link rel="preload" href="archivo-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="ibm-plex-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.min.css?v=2323dc188e"><link rel="icon" href="favicon-mark.svg" type="image/svg+xml"><link rel="icon" href="favicon-mark.png" type="image/png">
+
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"UTM tracking best practice: tagging rules that keep your reports clean","description":"UTM tracking best practice in plain terms: which tags to use, how to name them, when to leave them off, and how to check GA4 reads them the way you meant.","url":"https://faisalconsulting.co.uk/blog-utm-tagging-rules-that-keep-your-reports-clean.html","mainEntityOfPage":{"@type":"WebPage","@id":"https://faisalconsulting.co.uk/blog-utm-tagging-rules-that-keep-your-reports-clean.html"},"datePublished":"2026-12-16","dateModified":"2026-12-16","author":{"@type":"Person","@id":"https://faisalconsulting.co.uk/#faisal","name":"Faisal Mahmud","jobTitle":"Fractional Marketing Director","url":"https://faisalconsulting.co.uk/"},"publisher":{"@type":"Organization","@id":"https://faisalconsulting.co.uk/#org","name":"Faisal Consulting","url":"https://faisalconsulting.co.uk/","logo":{"@type":"ImageObject","url":"https://faisalconsulting.co.uk/logo.png"}},"image":"https://faisalconsulting.co.uk/social-preview.jpg"}</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://faisalconsulting.co.uk/"},{"@type":"ListItem","position":2,"name":"Insights","item":"https://faisalconsulting.co.uk/blog.html"},{"@type":"ListItem","position":3,"name":"UTM tracking best practice: tagging rules that keep your reports clean","item":"https://faisalconsulting.co.uk/blog-utm-tagging-rules-that-keep-your-reports-clean.html"}]}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header site-header--sticky">
+  <div class="wrap header-inner">
+    <a class="wordmark wordmark--logo" href="index.html"><img src="logo-reverse.svg" alt="Faisal Consulting" class="wordmark-img" width="202" height="34"></a>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu"><span></span><span></span><span></span></button>
+    <div class="header-links" id="nav-menu">
+      <a class="nav-link" href="case-studies.html">Case studies</a>
+      <a class="nav-link" href="services.html">Services</a>
+      <a class="nav-link" href="resources.html">Free resources</a>
+      <a class="nav-link" href="blog.html">Insights</a>
+      <a class="nav-cta" href="https://calendly.com/hello-faisalconsulting/30min">Book a call</a>
+    </div>
+  </div>
+</header>
+
+<main id="main-content">
+  <section class="hero wrap cs-hero">
+    <p class="back-link"><a href="blog.html">&larr; Insights</a></p>
+    <h1>UTM tracking best practice: tagging rules that keep your reports clean</h1>
+    <p class="hero-sub">16 December 2026</p>
+  </section>
+
+  <article class="blog-post wrap">
+    <p>UTM tracking best practice comes down to a few rules: use the same three tags on every campaign link, write every value in lowercase, name things the same way every time, and leave tags off links where they do harm. Follow those and your reports show where visitors came from. Skip them and the same campaign turns up under three names.</p>
+    <p>UTM tags are short labels added to the end of a link. When someone clicks it, Google Analytics reads the labels and records the source, the medium and the campaign. They are free and simple. They are also easy to get wrong, and the mistakes only show weeks later when the numbers do not add up.</p>
+    <p>This guide sets out the rules, explains why each one matters, and shows how to check your tags are working.</p>
+
+    <h2>What UTM tags are and what GA4 does with them</h2>
+    <p>Google's help page for GA4 lists the tags you can add to a link. The ones most businesses need are utm_source, utm_medium and utm_campaign. Two more are useful: utm_content, to tell apart two links or creatives in the same campaign, and utm_term, for a paid keyword. There is also utm_id, a campaign ID that Google suggests setting too.</p>
+    <p>When a visitor arrives through a tagged link, GA4 shows the values in the Traffic acquisition report, under session source, session medium and session campaign. It also uses the source and medium to decide which channel the visit belongs to, such as Email or Paid Social. That second step is where most messy reports start.</p>
+
+    <h2>Use source, medium and campaign on every tagged link</h2>
+    <p>Google says you should always use utm_source, utm_medium and utm_campaign together. If you set one tag, set all the relevant ones. Google's help page is clear about the cost of leaving one out: missing tags show up as (not set) in your reports.</p>
+    <p>A simple way to keep them straight:</p>
+    <ul>
+      <li>Source is where the click came from: the newsletter, the partner site, the social platform.</li>
+      <li>Medium is the type of channel: email, paid social, display, affiliate.</li>
+      <li>Campaign is the name of the push: the offer, the launch, the month.</li>
+      <li>Content is optional. Use it when one email or one ad has two links you want to compare.</li>
+    </ul>
+
+    <h2>Write every UTM value in lowercase</h2>
+    <p>This is the rule that saves the most trouble. Google states that tag values are case sensitive. A source written with a capital letter and the same source in lowercase are two different sources in GA4. So are two campaign names that differ only by a capital or an underscore.</p>
+    <p>Google recommends a strict naming convention with lowercase as the standard. Pick one way to join words, such as hyphens or underscores, and use it everywhere. Then nobody has to remember whether last month's newsletter was tagged with a capital N.</p>
+
+    <h2>Choose medium values that match GA4's channel rules</h2>
+    <p>GA4 sorts visits into default channels using fixed rules, and the medium value does much of the work. Google publishes those rules. Some examples:</p>
+    <ul>
+      <li>Email: the source or medium is email, or a close spelling such as e-mail.</li>
+      <li>Organic Social: the source is a known social site, or the medium is a word such as social or social-media.</li>
+      <li>Paid Social: the source is a known social site and the medium is a paid word, such as cpc, ppc, or anything starting with paid.</li>
+      <li>Unassigned: no rule matches. This is where invented medium values usually end up.</li>
+    </ul>
+
+    <h2>Avoid made-up medium values</h2>
+    <p>So a medium like newsletter-blast or fb-promo may feel descriptive, but GA4 cannot place it, and the visit lands in Unassigned. Check new medium values against Google's channel list before a campaign goes out, not after.</p>
+    <p>Google also advises one source value per platform, with separate values where a platform has distinct parts. Keep that list short and written down.</p>
+
+    <h2>Name campaigns the same way everywhere</h2>
+    <p>Google recommends that the campaign tag matches the exact campaign name in the platform you are running it in. That lets you lay GA4 next to the ad platform's own report without guessing which line is which.</p>
+    <p>A pattern that holds up is a fixed order of parts: the year or month, the market, the offer. Whatever pattern you choose matters less than everyone using it. Agencies, freelancers and your own team should all tag from the same list.</p>
+
+    <h2>Do not add UTM tags to Google Ads links</h2>
+    <p>For Google Ads, Google strongly recommends auto-tagging instead of UTM tags. Auto-tagging adds a click identifier to the landing page address and gives GA4 more detail about the campaign, ad group and keyword than manual tags can.</p>
+    <p>Google Ads help also explains that in GA4 auto-tagging takes priority over manual tagging, and GA4 has no setting to change that. So UTM tags on Google Ads links add work and do not give you the data you might expect. Google's GA4 help says manual tagging for Google Ads is only for the special case where a website does not accept extra parameters in its links.</p>
+    <p>Auto-tagging is on by default in new Google Ads accounts. It is still worth checking it is on in yours, and clicking one of your own ads to confirm the landing page loads properly with the identifier added.</p>
+
+    <h2>Where UTM tags belong, and where they do not</h2>
+    <p>UTM tags are for links that bring people to your site from somewhere else: emails, social posts, partner sites, QR codes on print, and ads on platforms that are not linked to GA4.</p>
+    <p>Leave them off links between your own pages. A tag on a menu link or a banner on your home page describes a click that started on your own site. It tells you nothing about where the visitor really came from, and it can hide the true source.</p>
+    <p>Also test what happens after the click. If a link passes through a redirect, check that the tags are still there on the page the visitor ends up on. Google warns that a redirect that drops parameters stops campaign data reaching Analytics.</p>
+
+    <h2>Keep one shared UTM sheet</h2>
+    <p>Rules only work if people can find them. Keep one sheet that lists the approved source and medium values, the campaign naming pattern and every tagged link you have built, with the date and the person who made it.</p>
+    <p>Build links with a tool rather than by hand. Google offers a free Campaign URL Builder for websites. A shared sheet with a builder in it works too, and it stops typing mistakes. The UTM Campaign Tracking Template on the Resources page of this site is one example.</p>
+
+    <h2>How to check your UTM tracking is working</h2>
+    <p>Once a campaign is live, open GA4 and go to the Traffic acquisition report. Change the main dimension to session source and medium, then to session campaign. Look for three things:</p>
+    <ul>
+      <li>The same campaign or source appearing twice with different spelling or capitals.</li>
+      <li>Rows showing (not set), which usually means a tag was left out.</li>
+      <li>Visits in the Unassigned channel, which usually means a medium value GA4 does not recognise.</li>
+    </ul>
+
+    <p>Fixing the tags only changes data from that point on. Past visits keep the labels they were recorded with. That is why the checks pay off most before a campaign starts, and in its first few days.</p>
+    <p>If your reports already show a mix of names, unassigned traffic and campaigns you cannot match to spend, a marketing performance audit is a sensible next step. It looks at tracking, attribution and channel data together, so you know which numbers you can trust before you make decisions on them.</p>
+  </article>
+<nav class="related-links wrap" aria-label="Related"><p><a href="marketing-performance-audit.html">Marketing Performance Audit: What It Covers</a> <span aria-hidden="true">·</span> <a href="services.html">Marketing Services and Engagement Models</a></p></nav>
+</main>
+
+<footer class="site-footer wrap">
+  <p>Faisal Mahmud <span aria-hidden="true">·</span> Alicante, Spain <span aria-hidden="true">·</span> <a href="https://www.linkedin.com/in/performance-marketing-and-digital-strategy/">LinkedIn</a> <span aria-hidden="true">·</span> <a href="privacy-policy.html">Privacy Policy</a></p>
+  <p class="footer-links"><a href="services.html">Marketing Services and Engagement Models</a> <span aria-hidden="true">·</span> <a href="fractional-cmo.html">Fractional CMO for UK and European Brands</a> <span aria-hidden="true">·</span> <a href="fractional-marketing-director.html">Fractional Marketing Director UK</a> <span aria-hidden="true">·</span> <a href="google-ads-audit.html">Google Ads Audit</a> <span aria-hidden="true">·</span> <a href="interim-marketing-director.html">Interim Marketing Director</a> <span aria-hidden="true">·</span> <a href="fractional-marketing-director-london.html">Fractional Marketing Director for London Businesses</a> <span aria-hidden="true">·</span> <a href="fractional-marketing-director-cost.html">How Much Does a Fractional Marketing Director Cost?</a> <span aria-hidden="true">·</span> <a href="ir35-fractional-marketing.html">IR35 and Fractional Marketing Directors, Explained</a> <span aria-hidden="true">·</span> <a href="marketing-performance-audit.html">Marketing Performance Audit: What It Covers</a> <span aria-hidden="true">·</span> <a href="marketing-consultant.html">Marketing Consultant, UK and Europe</a> <span aria-hidden="true">·</span> <a href="employer-branding-spain.html">Employer Branding Consultant Spain</a> <span aria-hidden="true">·</span> <a href="fractional-cmo-spain.html">Fractional CMO in Spain</a></p>
+</footer>
+
+<div id="cookie-banner" role="dialog" aria-live="polite" aria-label="Cookie choices" hidden>
+  <p>I use analytics and advertising measurement only if you accept. You can change your choice at any time. <a href="privacy-policy.html">Privacy Policy</a>.</p>
+  <button type="button" class="cookie-btn cookie-btn--accept" data-consent="accept">Accept</button>
+  <button type="button" class="cookie-btn cookie-btn--decline" data-consent="decline">Decline</button>
+</div>
+<script src="site.min.js?v=e2fcc6b16b"></script>
+</body>
+</html>

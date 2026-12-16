@@ -37,6 +37,7 @@
 - [Early-stage founder guidance](https://faisalconsulting.co.uk/founder-guidance.html): practical guidance on the fundamentals that are easy to get wrong early and expensive to fix later.
 
 ## Insights and resources
+- [UTM tracking best practice: tagging rules that keep your reports clean](https://faisalconsulting.co.uk/blog-utm-tagging-rules-that-keep-your-reports-clean.html): utm tracking best practice.
 - [Interim marketing cover: how to set it up so it actually works](https://faisalconsulting.co.uk/blog-covering-a-gap-in-marketing-leadership-interim-cover-that-works.html): interim marketing cover.
 - [Performance Max reporting: how to see what you are actually paying for](https://faisalconsulting.co.uk/blog-performance-max-how-to-see-what-you-are-actually-paying-for.html): performance max reporting.
 - [Employer branding in Spain: how to reach English-speaking talent](https://faisalconsulting.co.uk/blog-hiring-international-talent-in-spain-employer-branding-that-reaches-en.html): employer branding spain.

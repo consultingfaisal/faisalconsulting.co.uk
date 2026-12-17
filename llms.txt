@@ -37,6 +37,7 @@
 - [Early-stage founder guidance](https://faisalconsulting.co.uk/founder-guidance.html): practical guidance on the fundamentals that are easy to get wrong early and expensive to fix later.
 
 ## Insights and resources
+- [Your first marketing hire: who to hire first and how to set them up](https://faisalconsulting.co.uk/blog-building-a-small-in-house-marketing-team-who-to-hire-first.html): first marketing hire.
 - [UTM tracking best practice: tagging rules that keep your reports clean](https://faisalconsulting.co.uk/blog-utm-tagging-rules-that-keep-your-reports-clean.html): utm tracking best practice.
 - [Interim marketing cover: how to set it up so it actually works](https://faisalconsulting.co.uk/blog-covering-a-gap-in-marketing-leadership-interim-cover-that-works.html): interim marketing cover.
 - [Performance Max reporting: how to see what you are actually paying for](https://faisalconsulting.co.uk/blog-performance-max-how-to-see-what-you-are-actually-paying-for.html): performance max reporting.

@@ -47,6 +47,7 @@ Posts at average position 8 to 20, most impressions first (recent two weeks to 1
 
 ## Lessons
 
+- 2026-12-17, OWNER'S DECISION (keep until scored on 14 Jan 2027): publish new posts on Tuesday and Friday nights only. On every other night, do not write or open a pull request; end the run with one line saying it is a rest night. Reason: the 8 counted posts had 0 clicks and the effort moves to LinkedIn. Each new row must be a narrow question where page one is realistic (the 7 Dec lesson). Refreshing an older post that sits at position 8 to 20 is allowed on any night.
 - 2026-12-14: The growth focus definition post (chief marketing officer meaning, live since 5 Dec) already has 352 impressions at position 14.3, better than any older fractional post (positions 32 to 45). Plain definition posts on high volume queries rank faster: favour them in new rows.
 - 2026-12-14: X or Y comparison titles (3 counting posts) average 125 impressions at positions 33 to 45 with 0 clicks. Use fewer X or Y rows.
 - 2026-12-14: Paid media posts on one specific problem keep ranking near page one (fix underperforming Google Ads 9.5, brand or non brand 6.1, PPC agency 16.9) on low impressions. Keep about 1 row in 4 on specific Google Ads problems.

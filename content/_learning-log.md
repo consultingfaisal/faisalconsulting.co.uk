@@ -4,6 +4,7 @@ Kept by the daily post task. Not published (the site build skips files starting 
 
 ## Posts
 
+- 2026-12-18 | blog-broad-match-and-smart-bidding-when-to-let-google-choose.html | broad match smart bidding | Paid media and Google Ads | statement | 1197 words
 - 2026-12-17 | blog-building-a-small-in-house-marketing-team-who-to-hire-first.html | first marketing hire | Team and agency accountability (feeds services.html) | how to | 1183 words
 - 2026-12-16 | blog-utm-tagging-rules-that-keep-your-reports-clean.html | utm tracking best practice | Tracking and attribution | statement | 1192 words
 - 2026-12-15 | blog-covering-a-gap-in-marketing-leadership-interim-cover-that-works.html | interim marketing cover | Fractional and interim leadership | how to | 1260 words

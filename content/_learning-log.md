@@ -4,6 +4,7 @@ Kept by the daily post task. Not published (the site build skips files starting 
 
 ## Posts
 
+- 2026-12-25 | blog-your-first-marketing-plan-as-an-early-stage-founder.html | marketing plan for startups | Sectors and Spain | how to | 1391 words
 - 2026-12-22 | blog-how-to-tell-if-your-fractional-marketing-director-is-worth-it.html | fractional marketing director roi | Fractional and interim leadership | how to | 1376 words
 - 2026-12-18 | blog-broad-match-and-smart-bidding-when-to-let-google-choose.html | broad match smart bidding | Paid media and Google Ads | statement | 1197 words
 - 2026-12-17 | blog-building-a-small-in-house-marketing-team-who-to-hire-first.html | first marketing hire | Team and agency accountability (feeds services.html) | how to | 1183 words

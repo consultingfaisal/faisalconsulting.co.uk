@@ -4,6 +4,7 @@ Kept by the daily post task. Not published (the site build skips files starting 
 
 ## Posts
 
+- 2026-12-29 | blog-fractional-cmo-for-a-small-business-what-the-days-you-buy-will-cover.html | fractional cmo for small business | Fractional and interim leadership | statement | 1327 words
 - 2026-12-25 | blog-your-first-marketing-plan-as-an-early-stage-founder.html | marketing plan for startups | Sectors and Spain | how to | 1391 words
 - 2026-12-22 | blog-how-to-tell-if-your-fractional-marketing-director-is-worth-it.html | fractional marketing director roi | Fractional and interim leadership | how to | 1376 words
 - 2026-12-18 | blog-broad-match-and-smart-bidding-when-to-let-google-choose.html | broad match smart bidding | Paid media and Google Ads | statement | 1197 words
@@ -26,33 +27,34 @@ Kept by the daily post task. Not published (the site build skips files starting 
 
 ## Scoreboard
 
-Scored 22 Dec 2026 from Search Console (direct pull, 22 Nov to 19 Dec 2026). Newer posts have had only part of that window, so compare averages with care. A post counts once it has been live 14 days (published by 8 Dec 2026) and has 20 impressions. Teardowns are left out.
+Scored 29 Dec 2026 from Search Console (direct pull, 29 Nov to 26 Dec 2026). Newer posts have had only part of that window, so compare averages with care. A post counts once it has been live 14 days (published by 15 Dec 2026) and has 20 impressions. Teardowns are left out.
 
-Posts that count: 14. Clicks: 1 across all fourteen (the B2B marketing guide).
+Posts that count: 12. Clicks: 1 across all twelve (the B2B marketing guide).
 
 By pillar (average impressions and clicks per post):
-- Fractional and interim leadership: 10 posts, 401 impressions, 0.1 clicks. The plain guide to a fractional marketing director (2,769 impressions, position 25.9, was 32.2) carries most of it; without it the other nine average 138.
-- Paid media and Google Ads: 3 posts, 109 impressions, 0 clicks, positions 6 to 16.
+- Fractional and interim leadership: 9 posts, 493 impressions, 0.1 clicks. The plain guide to a fractional marketing director (3,052 impressions, position 19.4, was 25.9) carries most of it; without it the other eight average 174.
+- Paid media and Google Ads: too early (2 posts count: PPC agency 556 impressions, position 15.1; brand or non brand 47, position 6.2).
+- Team and agency accountability: too early (1 post counts: agency proposal, 34 impressions, position 18.2).
 - Tracking and attribution: too early (0 posts count).
-- Sectors and Spain: too early (1 post counts: healthcare clinic advertising, 81 impressions, position 20.3).
-- Team and agency accountability: too early (0 posts count).
+- Sectors and Spain: too early (0 posts count).
 
 By title shape:
-- Question: 3 posts, 1,047 impressions, 0 clicks. Without the plain guide the other two average 186.
-- Statement: 4 posts, 176 impressions, 0.25 clicks, positions 14 to 38.
-- How to: 3 posts, 110 impressions, 0 clicks, positions 10 to 35.
-- X or Y: 3 posts, 74 impressions, 0 clicks, positions 33 to 51.
-- Checklist: too early (1 post counts).
+- Question: 4 posts, 871 impressions, 0 clicks. Without the plain guide the other three average 144.
+- Statement: 3 posts, 259 impressions, 0.3 clicks, positions 14 to 38.
+- How to: 3 posts, 213 impressions, 0 clicks, positions 15 to 35.
+- X or Y: too early (2 posts count, positions 33 and 52).
+- Checklist: too early (0 posts count).
 
 ## Worth a push
 
-Posts at average position 8 to 20, most impressions first (22 Nov to 19 Dec 2026):
+Posts at average position 8 to 20, most impressions first (29 Nov to 26 Dec 2026):
+- blog-what-is-a-fractional-marketing-director-a-plain-guide-for-uk-businesse.html: 3,052 impressions, position 19.4, 0 clicks.
+- blog-ppc-agency-what-to-expect-and-what-to-check-before-you-hire-one.html: 556 impressions, position 15.1, 0 clicks.
 - blog-chief-marketing-officer-meaning-what-a-cmo-does-in-plain-terms.html: 352 impressions, position 14.3, 0 clicks.
-- blog-ppc-agency-what-to-expect-and-what-to-check-before-you-hire-one.html: 246 impressions, position 16.1, 0 clicks.
-- blog-fix-underperforming-google-ads-where-to-start-when-results-drop.html: 36 impressions, position 9.5, 0 clicks.
 
 ## Lessons
 
+- 2026-12-29: Plain explainers keep climbing with time: the fractional marketing director guide went from position 25.9 to 19.4 in a week and PPC agency from 246 to 556 impressions. The exception is the chief marketing officer meaning post, still on exactly 352 impressions since 14 Dec, so it has gained nothing new since then. Do not treat a fast first fortnight as proof; score again after four weeks.
 - 2026-12-22: Definition and explainer posts on high volume queries reach positions 14 to 16 within about two weeks (chief marketing officer meaning 14.3, PPC agency 16.1, up from 54 to 246 impressions since 14 Dec), while fractional posts stay between 26 and 51, apart from the hiring questions post at 12.7. New rows should be plain explainers or narrow buyer questions.
 - 2026-12-17, OWNER'S DECISION (keep until scored on 14 Jan 2027): publish new posts on Tuesday and Friday nights only. On every other night, do not write or open a pull request; end the run with one line saying it is a rest night. Reason: the 8 counted posts had 0 clicks and the effort moves to LinkedIn. Each new row must be a narrow question where page one is realistic (the 7 Dec lesson). Refreshing an older post that sits at position 8 to 20 is allowed on any night.
 - 2026-12-14: The growth focus definition post (chief marketing officer meaning, live since 5 Dec) already has 352 impressions at position 14.3, better than any older fractional post (positions 32 to 45). Plain definition posts on high volume queries rank faster: favour them in new rows.

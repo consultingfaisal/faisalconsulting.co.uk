@@ -4,6 +4,7 @@ Kept by the daily post task. Not published (the site build skips files starting 
 
 ## Posts
 
+- 2027-01-01 | blog-costa-blanca-businesses-google-ads-in-english-and-spanish-without-wast.html | google ads costa blanca (calendar query costa blanca marketing belongs to the service page) | Sectors and Spain | how to | 1306 words
 - 2026-12-29 | blog-fractional-cmo-for-a-small-business-what-the-days-you-buy-will-cover.html | fractional cmo for small business | Fractional and interim leadership | statement | 1327 words
 - 2026-12-25 | blog-your-first-marketing-plan-as-an-early-stage-founder.html | marketing plan for startups | Sectors and Spain | how to | 1391 words
 - 2026-12-22 | blog-how-to-tell-if-your-fractional-marketing-director-is-worth-it.html | fractional marketing director roi | Fractional and interim leadership | how to | 1376 words
